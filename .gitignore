@@ -6,3 +6,5 @@ users.txt
 
 # database
 db.sqlite3
+
+media/
