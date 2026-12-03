@@ -7,4 +7,7 @@ users.txt
 # database
 db.sqlite3
 
+# Environment variables
+.env
+
 media/
