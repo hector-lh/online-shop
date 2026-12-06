@@ -222,11 +222,10 @@ ul.errorlist {
 }
 
 .order-form {
-    float:left;
+    flex: 1;
 }
 
 .order-info {
-    float:right;
     width:300px;
     background:#efefef;
     padding:10px 20px;
@@ -246,7 +245,6 @@ ul.errorlist {
 
 .order-info p {
     font-weight:bold;
-    float:right;
 }
 
 .order-info span {
@@ -327,4 +325,10 @@ form div.field {
     background:#efefef;
     color:#666;
     border-radius:4px;
+}
+
+.checkout {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
 }
